@@ -1,0 +1,622 @@
+{
+  "dicePilgrimDefeated": false,
+  "garmondLibraryDefeatedHornet": false,
+  "garmondBlackThreadDefeated": false,
+  "EnemyJournalKillData": {
+    "list": [
+      {
+        "Name": "MossBone Crawler",
+        "Record": {
+          "Kills": 137,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "MossBone Fly",
+        "Record": {
+          "Kills": 74,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Roller",
+        "Record": {
+          "Kills": 67,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Mossbone Mother",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Goomba",
+        "Record": {
+          "Kills": 211,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Goomba Large",
+        "Record": {
+          "Kills": 37,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Flyer",
+        "Record": {
+          "Kills": 97,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Circler",
+        "Record": {
+          "Kills": 132,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Crawler",
+        "Record": {
+          "Kills": 40,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim 03",
+        "Record": {
+          "Kills": 120,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim 01",
+        "Record": {
+          "Kills": 382,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Aspid Collector",
+        "Record": {
+          "Kills": 33,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim Moss Spitter",
+        "Record": {
+          "Kills": 27,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Beast",
+        "Record": {
+          "Kills": 2,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim Fly",
+        "Record": {
+          "Kills": 21,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Dock Worker",
+        "Record": {
+          "Kills": 165,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim StaffWielder",
+        "Record": {
+          "Kills": 228,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Dock Flyer",
+        "Record": {
+          "Kills": 44,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Tar Slug",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Shield Dock Worker",
+        "Record": {
+          "Kills": 11,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Hopper",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Hunter Buzzer",
+        "Record": {
+          "Kills": 20,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Hunter Child",
+        "Record": {
+          "Kills": 23,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Hunter Tiny",
+        "Record": {
+          "Kills": 27,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Lace",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Hunter Throw",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Fields Goomba",
+        "Record": {
+          "Kills": 54,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Circler Vicious",
+        "Record": {
+          "Kills": 16,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Fields Flyer",
+        "Record": {
+          "Kills": 16,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim 02",
+        "Record": {
+          "Kills": 17,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim 04",
+        "Record": {
+          "Kills": 2,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Spine Floater",
+        "Record": {
+          "Kills": 18,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Song Golem",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim Bell Thrower",
+        "Record": {
+          "Kills": 243,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Crow",
+        "Record": {
+          "Kills": 103,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Crowman",
+        "Record": {
+          "Kills": 6,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Mite",
+        "Record": {
+          "Kills": 77,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Crowman Dagger",
+        "Record": {
+          "Kills": 10,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Farmer Catcher",
+        "Record": {
+          "Kills": 56,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Farmer Centipede",
+        "Record": {
+          "Kills": 17,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Farmer Scissors",
+        "Record": {
+          "Kills": 19,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Mitefly",
+        "Record": {
+          "Kills": 21,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Thumper",
+        "Record": {
+          "Kills": 10,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Rock Roller",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Gnat Giant",
+        "Record": {
+          "Kills": 6,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim Fisher",
+        "Record": {
+          "Kills": 14,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Pond Skater",
+        "Record": {
+          "Kills": 51,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Shellwood Gnat",
+        "Record": {
+          "Kills": 17,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Shellwood Wasp",
+        "Record": {
+          "Kills": 9,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Flower Drifter",
+        "Record": {
+          "Kills": 49,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Stick Insect Charger",
+        "Record": {
+          "Kills": 6,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Stick Insect",
+        "Record": {
+          "Kills": 6,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Pilgrim Bellthrower Fly",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bloom Puncher",
+        "Record": {
+          "Kills": 36,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Stick Insect Flyer",
+        "Record": {
+          "Kills": 31,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Splinter Queen",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Bell Goomba",
+        "Record": {
+          "Kills": 26,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bell Fly",
+        "Record": {
+          "Kills": 21,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Spinner Boss",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Rosary Pilgrim",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Hunter",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Weaver Servitor",
+        "Record": {
+          "Kills": 28,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Bone Goomba Bounce Fly",
+        "Record": {
+          "Kills": 27,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Roof Crab",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Pilgrim 05",
+        "Record": {
+          "Kills": 1,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Skull King",
+        "Record": {
+          "Kills": 2,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Blade Spider",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Coral Judge",
+        "Record": {
+          "Kills": 3,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Pilgrim Hiker",
+        "Record": {
+          "Kills": 5,
+          "HasBeenSeen": false
+        }
+      },
+      {
+        "Name": "Coral Conch Shooter",
+        "Record": {
+          "Kills": 7,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Roachfeeder Short",
+        "Record": {
+          "Kills": 2,
+          "HasBeenSeen": true
+        }
+      },
+      {
+        "Name": "Dock Bomber",
+        "Record": {
+          "Kills": 2,
+          "HasBeenSeen": true
+        }
+      }
+    ]
+  },
+  "encounteredMossMother": true,
+  "defeatedMossMother": true,
+  "defeatedMossEvolver": false,
+  "EncounteredBonetownBoss": false,
+  "DefeatedBonetownBoss": false,
+  "HeardBoneBottomShopKeepPostBoss": false,
+  "bonegraveRosaryPilgrimDefeated": false,
+  "skullKingDefeated": true,
+  "skullKingDefeatedBlackThreaded": false,
+  "encounteredBellBeast": true,
+  "defeatedBellBeast": true,
+  "rockRollerDefeated_bone01": true,
+  "rockRollerDefeated_bone06": true,
+  "rockRollerDefeated_bone07": true,
+  "ant02GuardDefeated": false,
+  "defeatedAntQueen": false,
+  "defeatedAntQueenAfterRedMemory": false,
+  "encounteredLace1": true,
+  "encounteredLace1Grotto": false,
+  "encounteredLaceBlastedBridge": false,
+  "defeatedLace1": true,
+  "encounteredSongGolem": true,
+  "defeatedSongGolem": true,
+  "encounteredDockForemen": false,
+  "defeatedDockForemen": false,
+  "defeatedBoneFlyerGiant": false,
+  "defeatedBoneFlyerGiantGolemScene": false,
+  "encounteredAntTrapper": false,
+  "defeatedAntTrapper": false,
+  "defeatedGuardBoneEast25": false,
+  "encounteredVampireGnat_05": true,
+  "encounteredVampireGnat_07": true,
+  "encounteredVampireGnatBoss": true,
+  "defeatedVampireGnatBoss": false,
+  "VampireGnatDefeatedBeforeCaravanArrived": false,
+  "encounteredCrowCourt": false,
+  "defeatedCrowCourt": false,
+  "defeatedWispPyreEffigy": false,
+  "roofCrabDefeated": true,
+  "encounteredSpinner": true,
+  "spinnerDefeated": true,
+  "SpinnerDefeatedTimePassed": true,
+  "encounteredSplinterQueen": true,
+  "defeatedSplinterQueen": true,
+  "defeatedShellwoodRosaryPilgrim": true,
+  "shellwoodSlabflyDefeated": false,
+  "encounteredSeth": false,
+  "defeatedSeth": false,
+  "encounteredFlowerQueen": false,
+  "defeatedFlowerQueen": false,
+  "defeatedRoachkeeperChef": false,
+  "encounteredPhantom": false,
+  "defeatedPhantom": false,
+  "DefeatedSwampShaman": false,
+  "defeatedZapGuard1": false,
+  "encounteredCoralDrillers": true,
+  "defeatedCoralDrillers": false,
+  "defeatedCoralBridgeGuard1": false,
+  "defeatedCoralBridgeGuard2": false,
+  "encounteredCoralKing": false,
+  "defeatedCoralKing": false,
+  "encounteredLastJudge": false,
+  "defeatedLastJudge": false,
+  "EncounteredSummonedSaviour": false,
+  "encounteredCoralDrillerSolo": false,
+  "defeatedCoralDrillerSolo": false,
+  "defeatedZapCoreEnemy": false,
+  "defeatedGreyWarrior": false,
+  "encounteredPharloomEdge": true,
+  "encounteredPharloomEdgeAct3": false,
+  "encounteredFirstWeaver": false,
+  "defeatedFirstWeaver": false,
+  "defeatedBroodMother": false,
+  "encounteredLibraryEntryBattle": false,
+  "encounteredTrobbio": false,
+  "defeatedTrobbio": false,
+  "encounteredTormentedTrobbio": false,
+  "defeatedTormentedTrobbio": false,
+  "encounteredCogworkDancers": false,
+  "defeatedCogworkDancers": false,
+  "encounteredLaceTower": false,
+  "defeatedLaceTower": false,
+  "wardBossEncountered": false,
+  "wardBossDefeated": false,
+  "wardBossHatchOpened": false,
+  "collectedWardBossKey": false,
+  "cog7_automaton_defeated": false,
+  "encounteredSongChevalierBoss": false,
+  "defeatedSongChevalierBoss": false,
+  "encounteredSilk": false,
+  "encounteredSurfaceEdge": false,
+  "encounteredWhiteCloverstagMid": false,
+  "encounteredWhiteCloverstag": false,
+  "defeatedWhiteCloverstag": false,
+  "encounteredCloverDancers": false,
+  "defeatedCloverDancers": false,
+  "EncounteredLostLace": false,
+  "defeatedBayTownAssault": false,
+  "defeatedBayGull": false,
+  "encounteredKelpPirateCrew": false,
+  "defeatedKelpPirateCrew": false,
+  "bayPirateBossFinalEncountered": false,
+  "bayPirateBossDefeated_posX": 0,
+  "encounteredBlueAngel": false,
+  "defeatedBlueAngel": false,
+  "tavernMollusc_bluebloodDefeated": false,
+  "bossStatueTargetLevel": 0,
+  "bossRushMode": false,
+  "unlockedNewBossStatue": false
+}
