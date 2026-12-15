@@ -1,0 +1,372 @@
+{
+  "fixerQuestBoardConvo": false,
+  "fixerAcceptedQuestConvo": false,
+  "shermaQuestActive": false,
+  "garmondFinalQuestReady": false,
+  "seenJournalQuestUpdateMsg": false,
+  "ShakraFinalQuestAppear": false,
+  "HeardMelodyConductorNoQuest": false,
+  "bonebottomQuestBoardFixed": false,
+  "ShopkeeperQuestMentioned": false,
+  "pilgrimQuestSpoolCollected": false,
+  "HuntressQuestOffered": false,
+  "HuntressRuntQuestOffered": false,
+  "HalfwayBartenderOfferedQuest": false,
+  "vampireGnatRequestedAid": false,
+  "WoodWitchOfferedItemQuest": false,
+  "WoodWitchOfferedFlowerQuest": true,
+  "WoodWitchTalkedPostQuest": false,
+  "BlueScientistQuestOffered": false,
+  "BlueScientistPreQuest2Convo": false,
+  "BlueScientistQuest2Offered": false,
+  "BlueScientistQuest3Offered": false,
+  "DustTradersOfferedQuest": false,
+  "BelltownCouriersBayQuestAvailableDlg": false,
+  "PinsmithQuestOffered": true,
+  "BelltownBagpipersOfferedQuest": false,
+  "BelltownDoctorQuestOffered": false,
+  "pinstressQuestReady": false,
+  "PinstressPeakQuestOffered": false,
+  "SteelQuestSpots": [
+    {
+      "SceneName": "Aspid_01",
+      "IsSeen": false
+    },
+    {
+      "SceneName": "Hang_08",
+      "IsSeen": false
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "IsSeen": false
+    }
+  ],
+  "GourmandServantOfferedQuest": false,
+  "CaretakerOfferedSnareQuest": false,
+  "songChevalierQuestReady": false,
+  "FleaQuestOffered": true,
+  "SeamstressOfferedQuest": true,
+  "BayMansionAttendantOfferedRodQuest": false,
+  "BayMansionAttendantQuestUpdated": false,
+  "bayTownGreeter_questboardConvo": false,
+  "smeebugSentQuest": false,
+  "smeebugOfferedQuest": false,
+  "smeebugRequestedLodestone": false,
+  "Boatbug_requestedLightningShield": false,
+  "tavernBartender_requestedGullRemains": false,
+  "tavernLookout_questOffered": false,
+  "tavernLookout_questCompleteConvo": false,
+  "promisedFirstWish": true,
+  "QuestPaneHasNew": false,
+  "QuestCompletionData": {
+    "savedData": [
+      {
+        "Name": "Citadel Seeker",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": false,
+          "WasEverCompleted": false
+        }
+      },
+      {
+        "Name": "Save the Fleas Pre",
+        "Data": {
+          "HasBeenSeen": false,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Save the Fleas",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Mossberry Collection Pre",
+        "Data": {
+          "HasBeenSeen": false,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Mossberry Collection 1",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Building Materials",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Pilgrim Rags",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 12,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Brolly Get",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Journal",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": false,
+          "WasEverCompleted": false
+        }
+      },
+      {
+        "Name": "Building Materials (Bridge)",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Rock Rollers",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 3,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "The Threadspun Town",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Shell Flowers",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Shiny Bell Goomba",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 8,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Save Courier Short",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Crow Feathers Pre",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "A Pinsmiths Tools",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": false,
+          "WasEverCompleted": false
+        }
+      },
+      {
+        "Name": "Belltown House Start",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Crow Feathers",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 25,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Skull King",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": true,
+          "WasEverCompleted": true
+        }
+      },
+      {
+        "Name": "Grand Gate Bellshrines",
+        "Data": {
+          "HasBeenSeen": true,
+          "IsAccepted": true,
+          "CompletedCount": 0,
+          "IsCompleted": false,
+          "WasEverCompleted": false
+        }
+      }
+    ]
+  },
+  "QuestRumourData": {
+    "savedData": []
+  },
+  "MushroomQuestFound1": false,
+  "MushroomQuestFound2": false,
+  "MushroomQuestFound3": false,
+  "MushroomQuestFound4": false,
+  "MushroomQuestFound5": false,
+  "MushroomQuestFound6": false,
+  "MushroomQuestFound7": false,
+  "StoryEvents": [
+    {
+      "EventType": 0,
+      "SceneName": "Bone_East_20",
+      "PlayTime": 44306.94
+    },
+    {
+      "EventType": 2,
+      "SceneName": "Bonetown",
+      "PlayTime": 52735.4453
+    },
+    {
+      "EventType": 0,
+      "SceneName": "Bonetown",
+      "PlayTime": 57783.78
+    },
+    {
+      "EventType": 3,
+      "SceneName": "Bone_East_10_Room",
+      "PlayTime": 58337.6133
+    },
+    {
+      "EventType": 3,
+      "SceneName": "Greymoor_16",
+      "PlayTime": 75031.45
+    },
+    {
+      "EventType": 3,
+      "SceneName": "Bonetown",
+      "PlayTime": 81267.8047
+    },
+    {
+      "EventType": 0,
+      "SceneName": "Crawl_02",
+      "PlayTime": 82909.49
+    },
+    {
+      "EventType": 0,
+      "SceneName": "Shellwood_14",
+      "PlayTime": 87437.3047
+    },
+    {
+      "EventType": 3,
+      "SceneName": "Belltown",
+      "PlayTime": 106313.25
+    },
+    {
+      "EventType": 1,
+      "SceneName": "Belltown",
+      "PlayTime": 109291.047
+    },
+    {
+      "EventType": 1,
+      "SceneName": "Weave_11",
+      "PlayTime": 114273.633
+    },
+    {
+      "EventType": 3,
+      "SceneName": "Bone_18",
+      "PlayTime": 121882.328
+    },
+    {
+      "EventType": 0,
+      "SceneName": "Weave_05b",
+      "PlayTime": 126560.742
+    },
+    {
+      "EventType": 3,
+      "SceneName": "Coral_02",
+      "PlayTime": 129291.508
+    },
+    {
+      "EventType": 1,
+      "SceneName": "Greymoor_02",
+      "PlayTime": 135956.844
+    },
+    {
+      "EventType": 1,
+      "SceneName": "Bone_East_13",
+      "PlayTime": 143160.281
+    },
+    {
+      "EventType": 0,
+      "SceneName": "Dock_08",
+      "PlayTime": 144496.3
+    }
+  ]
+}
