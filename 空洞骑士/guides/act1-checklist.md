@@ -5,7 +5,7 @@
 - [x] 苔藓之母、钟道兽、蕾丝首次、第四合唱者、甲木林 Sister Splinter、黑寡妇。
 - [x] 冲刺、漂泊者披风、蛛攀术、针刺琴。
 - [x] 髓骨洞窟、深坞（远野交界）、钟心镇、甲木林钟殿。
-- [ ] 灰沼钟殿（bellShrineGreymoor=false，玩家亦确认）。
+- [x] 灰沼钟殿（玩家确认已敲响，覆盖旧快照 false）；五钟5/5。
 - [ ] 末代裁决者（defeatedLastJudge=false），常规大门路线。
 - 另有罪途/迷雾/废弃管风琴路线，不必为全成就刻意绕过裁决者。
 
@@ -31,6 +31,6 @@ QuestCompletionData 21 条，17 条 IsCompleted=true，含前置/内部记录，
 | 皮尔比名字 | learnedPilbyName=false；已死亡 | 本周目对话分支已错过，无须重玩以追求成就 |
 | Garmond & Zaza | metGarmond=true，garmondPurposeConvo=true | 已有第一幕交谈证据；第二幕留意友好切磋，不要跳过 |
 
-第一幕并非必须清空所有支线才能进入第二幕，多数可回头补。当前推荐：灰沼钟殿→鸦虫湖灵丝风暴（如果打不过可后置）→蚀阶学习针技→末代裁决者。若希望先完整探索，可在灰沼之后去罪途接 Roach Guts 并处理绿色王子。进入第三幕前另行核对时限任务和结局。
+第一幕并非必须清空所有支线才能进入第二幕，多数可回头补。当前推荐：鸦虫湖灵丝风暴（灰沼钟殿已完成）（如果打不过可后置）→蚀阶学习针技→末代裁决者。若希望先完整探索，可在灰沼之后去罪途接 Roach Guts 并处理绿色王子。进入第三幕前另行核对时限任务和结局。
  
 资料（机制及位置，非玩家完成证据）：https://hollowknight.wiki/w/Wishes ; https://hollowknight.wiki/w/Garmond_and_Zaza ; https://hollowknight.wiki/w/Restoration_of_Bellhart ; https://hollowknight.wiki/w/Roach_Guts_(Wish) ; https://hollowknight.wiki/w/Alchemist%27s_Assistant ; https://hundopath.com/games/hollow-knight-silksong/guide/blasted-steps ; https://dimitris-klis.github.io/Silksong-Progress-Tracker/ 。外部站点可能包含新版本内容，以上只作现有主线相关核查。
