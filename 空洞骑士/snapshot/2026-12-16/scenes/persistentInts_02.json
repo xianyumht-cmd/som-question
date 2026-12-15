@@ -1,0 +1,232 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "rosary_cache_bell_ground (1)",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "rosary_cache_bell_ground",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01b",
+      "ID": "rosary_string_small_half",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01b",
+      "ID": "rosary_shrine_small",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01b",
+      "ID": "rosary_string_small",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_02",
+      "ID": "Hornet_cage_rect_lift",
+      "Value": 1,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_16",
+      "ID": "Mapper NPC",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellgrave",
+      "ID": "Rosary Pilgrim",
+      "Value": 45,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_01",
+      "ID": "Mapper NPC",
+      "Value": 1,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shell Shard Fossil Tiny Bumpy",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shell Shard Fossil Tiny Bumpy (2)",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shell Shard Fossil Tiny Bumpy (1)",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shell Shard Fossil Tiny Egg",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shell Shard Fossil Mid",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "rosary_cache_bell_ground",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "rosary_string_small",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "rosary_string_medium",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_Shrine",
+      "ID": "Bellshrine Sequence Bellhart",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Aspid_01",
+      "ID": "Courier Short",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_04_left",
+      "ID": "ant_rosary_string (1)",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_04_left",
+      "ID": "ant_item_string",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_04_left",
+      "ID": "ant_rosary_string",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_04_mid",
+      "ID": "Mapper NPC",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellshrine_03",
+      "ID": "Bellshrine Sequence",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Shell Shard Fossil Tiny Bumpy",
+      "Value": 0,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Shell Shard Fossil Tiny Egg",
+      "Value": 0,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Shell Shard Fossil Tiny Front",
+      "Value": 0,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Coral_12",
+      "ID": "Mapper NPC (1)",
+      "Value": 1,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "Green Prince Sit",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "rosary_string_small_half",
+      "Value": -1,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "rosary_string_small_half (1)",
+      "Value": -1,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_03",
+      "ID": "rosary_string_small_half",
+      "Value": 1,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_03",
+      "ID": "Shell Shard Fossil Tiny Bumpy",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Dust_03",
+      "ID": "Shell Shard Fossil Tiny Egg",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Dust_03",
+      "ID": "Shell Shard Fossil Tiny Front",
+      "Value": 1,
+      "Mutator": 1
+    },
+    {
+      "SceneName": "Greymoor_24",
+      "ID": "NPC",
+      "Value": 2,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09b",
+      "ID": "ant_rosary_string",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09b",
+      "ID": "ant_rosary_string (1)",
+      "Value": 0,
+      "Mutator": 0
+    }
+  ]
+}
