@@ -1,0 +1,844 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Tut_01",
+      "ID": "Interact Reminder (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Reminder Look Down",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Bone Chest",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Moss Vine Cluster (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Moss Vine Cluster",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Moss Vine Cluster (3)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Sound Control",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Remasker New (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Remasker New (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Remasker New thumper",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Weakness Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Silkfly Ambient (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Silkfly Ambient",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Silkfly Ambient (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Silkfly Ambient (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01",
+      "ID": "Bone Thumper",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_02",
+      "ID": "Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_02",
+      "ID": "Remasker (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_02",
+      "ID": "One Way VineWall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_02",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_02",
+      "ID": "moss_berry_fruit",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01b",
+      "ID": "remask right",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_01b",
+      "ID": "moss_berry_fruit",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_03",
+      "ID": "Interact Reminder",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_03",
+      "ID": "Weakness Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_03",
+      "ID": "Silkfly Ambient",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_03",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_03",
+      "ID": "Moss Vine Cluster",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Tut_03",
+      "ID": "Moss Vine Cluster (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Geo Med Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Weakness Scene",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Bone Lever",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bonetown",
+      "ID": "Mapper Sit NPC",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Inverse Remasker (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Secret Mask",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Collapser Small (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Geo Small Persistent (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Rock Roller",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Bone Lever",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01",
+      "ID": "Rock Roller_item_Rock Rollers",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Inverse Remasker",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Inverse Remasker (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Geo Med Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_02",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_02",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_02",
+      "ID": "Chain Drop Platform",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_03",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Bone Gate",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Song_lever_side right",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent (6)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent (5)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Rock Roller",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Bone Lever",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Breakable Wall (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Breakable Wall (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Bone Carriage",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_10",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_10",
+      "ID": "Song_Gate_small",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_10",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_10",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_10",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_10",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "GLOBAL_SHARED",
+      "ID": "Caravan Troupe Hunter",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "GLOBAL_SHARED",
+      "ID": "Caravan Lech",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_01",
+      "ID": "Trapdoor Lever",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_01",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_01",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_01",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_01",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_01",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Vine Platform",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "moss_bone_plaque",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Silkfly Ambient (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Silkfly Ambient (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Silkfly Ambient",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Thick Silk Vines",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Thick Silk Vines (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Reminder Silk Skill (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02",
+      "ID": "Reminder Silk Skill",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_05b",
+      "ID": "Secret Sound Region",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_05b",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_02c",
+      "ID": "Moss Creep NPC",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_11",
+      "ID": "Generic Pickup(Clone)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Aspid_01",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Aspid_01",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Aspid_01",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Memory_Silk_Heart_BellBeast",
+      "ID": "glow_rim_Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_14",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_14",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_14",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Remasker New (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Remasker New (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Rock Roller",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall fake (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall fake",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall fake (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall fake (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "explode_wall (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "tool_metal_deposit",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Collectable Item Pickup - Tool Metal",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_07",
+      "ID": "Rock Roller_item_Rock Rollers",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_06",
+      "ID": "Rock Roller",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_06",
+      "ID": "Rock Roller_item_Rock Rollers",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_18",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_18",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_08",
+      "ID": "lever",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_08",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    }
+  ]
+}
