@@ -21,7 +21,7 @@
     "snapshot_completion_pct": 31,
     "snapshot_playtime_seconds": 145490.484,
     "snapshot_respawn_scene": "Bonetown",
-    "current_location_last_reported": "骸底镇（长椅已修复，见过葬礼）",
+    "current_location_last_reported": "灰沼钟殿附近（玩家刚敲钟）",
     "max_health": 6,
     "mask_fragments_uncombined": 2,
     "mask_fragments_total_inferred": 6,
@@ -154,13 +154,13 @@
       "The Threadspun Town",
       "Shiny Bell Goomba",
       "Crow Feathers",
-      "Belltown House Start"
+      "Belltown House Start",
+      "五座钟殿全部敲响（玩家确认最后一座；任务界面交付状态未核验）"
     ],
     "open_snapshot": [
       "Citadel Seeker",
       "Journal",
-      "A Pinsmiths Tools",
-      "Grand Gate Bellshrines"
+      "A Pinsmiths Tools"
     ]
   },
   "bosses": {
@@ -185,26 +185,32 @@
   },
   "next_actions": [
     {
-      "id": "act1-main",
+      "id": "thread-storm",
       "priority": 1,
-      "goal": "敲响灰沼最后一座钟殿（已确认4/5），然后前往蚀阶末代裁决者，进入第二幕。",
+      "goal": "灰沼鸦虫湖上层获取灵丝风暴；若困难可后置",
+      "status": "open"
+    },
+    {
+      "id": "act1-main",
+      "priority": 2,
+      "goal": "五座钟殿均已敲响；前往蚀阶开启大门并挑战末代裁决者，先按既定路线补支线",
       "status": "open"
     },
     {
       "id": "locket-review",
-      "priority": 2,
+      "priority": 3,
       "goal": "检查并按需要使用快照中的2个回忆挂坠；不要假设现仍持有。",
       "status": "unknown"
     },
     {
       "id": "pinsmith",
-      "priority": 3,
+      "priority": 4,
       "goal": "第二次织针强化需第二幕圣堡苍白油，优先低语书库通往圣咏殿的隐藏拾取点；返回钟心镇普林尼。不是敲钟直接升级。",
       "status": "open"
     },
     {
       "id": "spool-slab",
-      "priority": 4,
+      "priority": 5,
       "goal": "若想先补第6块灵丝轴碎片，核实罪石牢狱入场条件；不强行进入。",
       "status": "unknown"
     }
@@ -251,6 +257,13 @@
       "target": "grand-gate-bells",
       "status": "save_confirmed",
       "effect": "存档五钟已敲四座，灰沼未敲；玩家报告一致。纠正第二次武器强化前置为第二幕苍白油。"
+    },
+    {
+      "id": "evt-20261216-007",
+      "type": "main_story",
+      "target": "greymoor-bellshrine",
+      "status": "player_confirmed",
+      "effect": "灰沼钟殿已敲响，五钟4/5→5/5；大门实际开启及长椅激活未确认"
     }
   ],
   "uncertainty": [
@@ -303,16 +316,20 @@
     }
   },
   "main_gate": {
-    "status": "save_confirmed",
+    "status": "player_confirmed",
     "bellshrines": {
       "marrow": true,
       "deep_docks": true,
-      "greymoor": false,
+      "greymoor": true,
       "bellhart": true,
       "shellwood": true
     },
     "source": "snapshot/2026-12-16/player/exploration.json",
-    "player_report": "朝圣大门还差灰沼的钟声，与存档一致",
-    "next": "敲响灰沼钟殿，再前往蚀阶挑战末代裁决者"
+    "player_report": "灰沼钟殿已敲响；其余四座由快照确认",
+    "next": "五钟齐全；朝圣大门可前往开启，实际开门尚未确认；按玩家选定路线先取灵丝风暴",
+    "bellshrines_evidence": {
+      "greymoor": "player_confirmed: evt-20261216-007",
+      "others": "save_confirmed: snapshot/2026-12-16/player/exploration.json"
+    }
   }
 }
