@@ -1,0 +1,591 @@
+{
+  "PurchasedBonebottomFaithToken": true,
+  "PurchasedBonebottomHeartPiece": true,
+  "PurchasedBonebottomToolMetal": true,
+  "PurchasedPilgrimsRestToolPouch": true,
+  "PurchasedPilgrimsRestMemoryLocket": true,
+  "HalfwayDrinksPurchased": 1,
+  "PurchasedBelltownShellFragment": false,
+  "PurchasedBelltownToolPouch": false,
+  "PurchasedBelltownSpoolSegment": true,
+  "PurchasedBelltownMemoryLocket": true,
+  "BelltownCouriersNotPurchasedDlg": false,
+  "BelltownCouriersPurchasedDlgBitmask": 0,
+  "CollectedToolMetal": true,
+  "MementosDeposited": {
+    "savedData": []
+  },
+  "MateriumCollected": {
+    "savedData": []
+  },
+  "ReelbugsDeposited": {
+    "savedData": []
+  },
+  "ForgeDaughterPurchaseDlg": true,
+  "ForgeDaughterSpentToolMetal": true,
+  "PurchasedForgeToolKit": true,
+  "purchasedGrindleSimpleKey": false,
+  "purchasedGrindleMemoryLocket": false,
+  "purchasedGrindleSpoolPiece": false,
+  "purchasedGrindleToolKit": false,
+  "PurchasedArchitectToolKit": false,
+  "PurchasedArchitectKey": false,
+  "PurchasedBayMemoryLocket": false,
+  "PurchasedBaySimpleKey": false,
+  "PurchasedBayTreasureTracker": false,
+  "HasLocketLure": false,
+  "ToolEquips": {
+    "savedData": [
+      {
+        "Name": "Hunter",
+        "Data": {
+          "IsUnlocked": true,
+          "Slots": [
+            {
+              "EquippedTool": "Straight Pin",
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Mosscreep Tool 1",
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Weighted Anklet",
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Silk Spear",
+              "IsUnlocked": false
+            },
+            {
+              "IsUnlocked": false
+            },
+            {
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Bone Necklace",
+              "IsUnlocked": true
+            }
+          ],
+          "DisplayNewIndicator": false
+        }
+      },
+      {
+        "Name": "Reaper",
+        "Data": {
+          "IsUnlocked": true,
+          "Slots": [
+            {
+              "EquippedTool": "Silk Spear",
+              "IsUnlocked": true
+            },
+            {
+              "EquippedTool": "Flintstone",
+              "IsUnlocked": true
+            },
+            {
+              "EquippedTool": "Flea Brew",
+              "IsUnlocked": true
+            },
+            {
+              "EquippedTool": "Poison Pouch",
+              "IsUnlocked": true
+            },
+            {
+              "EquippedTool": "White Ring",
+              "IsUnlocked": true
+            },
+            {
+              "EquippedTool": "Bone Necklace",
+              "IsUnlocked": true
+            },
+            {
+              "EquippedTool": "Weighted Anklet",
+              "IsUnlocked": true
+            }
+          ],
+          "DisplayNewIndicator": false
+        }
+      },
+      {
+        "Name": "Hunter_v2",
+        "Data": {
+          "IsUnlocked": true,
+          "Slots": [
+            {
+              "EquippedTool": "Straight Pin",
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Mosscreep Tool 1",
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Compass",
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Silk Spear",
+              "IsUnlocked": false
+            },
+            {
+              "IsUnlocked": false
+            },
+            {
+              "IsUnlocked": false
+            },
+            {
+              "EquippedTool": "Bone Necklace",
+              "IsUnlocked": true
+            }
+          ],
+          "DisplayNewIndicator": false
+        }
+      }
+    ]
+  },
+  "ExtraToolEquips": {
+    "savedData": []
+  },
+  "Tools": {
+    "savedData": [
+      {
+        "Name": "Bone Necklace",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Compass",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Silk Spear",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Mosscreep Tool 1",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Rosary Magnet",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Straight Pin",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 15
+        }
+      },
+      {
+        "Name": "Sting Shard",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 7
+        }
+      },
+      {
+        "Name": "Bell Bind",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Lava Charm",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Weighted Anklet",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Flea Brew",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 3
+        }
+      },
+      {
+        "Name": "Harpoon",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 12
+        }
+      },
+      {
+        "Name": "Dead Mans Purse",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Poison Pouch",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Multibind",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "White Ring",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Barbed Wire",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 0
+        }
+      },
+      {
+        "Name": "Flintstone",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 3
+        }
+      },
+      {
+        "Name": "Pimpilo",
+        "Data": {
+          "IsUnlocked": true,
+          "IsHidden": false,
+          "HasBeenSeen": true,
+          "HasBeenSelected": false,
+          "AmountLeft": 5
+        }
+      }
+    ]
+  },
+  "ToolLiquids": {
+    "savedData": [
+      {
+        "Name": "Flea Brew",
+        "Data": {
+          "RefillsLeft": 4,
+          "SeenEmptyState": false,
+          "UsedExtra": false
+        }
+      }
+    ]
+  },
+  "ToolPouchUpgrades": 1,
+  "ToolKitUpgrades": 2,
+  "Collectables": {
+    "savedData": [
+      {
+        "Name": "Mossberry",
+        "Data": {
+          "Amount": 2,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Rosary_Set_Frayed",
+        "Data": {
+          "Amount": 3,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Quill",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 24,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Tool Metal",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Rosary_Set_Small",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Pilgrim Rag",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 0,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Rosary_Set_Medium",
+        "Data": {
+          "Amount": 2,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Shard Pouch",
+        "Data": {
+          "Amount": 7,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Tool Pouch&Kit Inv",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 4,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Common Spine",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Dresses",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 2,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "R Bone Record",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Simple Key",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Crest Socket Unlocker",
+        "Data": {
+          "Amount": 2,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Great Shard",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Rock Roller Item",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Shell Flower",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "R Weaver Totem",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "R Seal Chit",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Silver Bellclapper",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "R Weaver Record",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Crow Feather",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Skull King Fragment",
+        "Data": {
+          "Amount": 0,
+          "IsSeenMask": 0,
+          "AmountWhileHidden": 0
+        }
+      },
+      {
+        "Name": "Rosary_Set_Large",
+        "Data": {
+          "Amount": 1,
+          "IsSeenMask": 1,
+          "AmountWhileHidden": 0
+        }
+      }
+    ]
+  },
+  "Relics": {
+    "savedData": [
+      {
+        "Name": "Bone Record Greymoor_flooded_corridor",
+        "Data": {
+          "IsCollected": true,
+          "IsDeposited": true,
+          "HasSeenInRelicBoard": true
+        }
+      },
+      {
+        "Name": "Weaver Totem Bonetown_upper_room",
+        "Data": {
+          "IsCollected": true,
+          "IsDeposited": true,
+          "HasSeenInRelicBoard": true
+        }
+      },
+      {
+        "Name": "Seal Chit Aspid_01",
+        "Data": {
+          "IsCollected": true,
+          "IsDeposited": true,
+          "HasSeenInRelicBoard": true
+        }
+      },
+      {
+        "Name": "Weaver Record Weave_08",
+        "Data": {
+          "IsCollected": true,
+          "IsDeposited": true,
+          "HasSeenInRelicBoard": true
+        }
+      }
+    ]
+  }
+}
