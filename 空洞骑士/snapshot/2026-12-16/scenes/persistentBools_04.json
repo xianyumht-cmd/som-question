@@ -1,0 +1,844 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "craw_court_summons_pin",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "Hornet_cage_rect_lift",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_19",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_19",
+      "ID": "Bone Chest",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_19",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_19",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_19",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "One Way Wall (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "One Way Wall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "One Way Wall (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "One Way Wall (5)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "Collapser Small_Bell_Type",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "Collapser Small_Bell_Type (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement_03",
+      "ID": "Collapser Small_Bell_Type (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01b",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_02",
+      "ID": "Breakable Wall (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_02",
+      "ID": "Heart Piece",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_02",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_02",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_02",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_02",
+      "ID": "aspid_sealed_gate_stone",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Mosstown_03",
+      "ID": "Shellwood Twig Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_04b",
+      "ID": "Shellwood Twig Wall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellgrave",
+      "ID": "grave_marker_break_grey (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellgrave",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellgrave",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellgrave",
+      "ID": "Rosary Pilgrim",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_08c",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_08c",
+      "ID": "Shellwood Twig Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_08c",
+      "ID": "craw_court_summons_pin",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_01",
+      "ID": "thread_memory",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_10",
+      "ID": "Nectar Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_10",
+      "ID": "Silkfly Ambient Perched",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_10",
+      "ID": "Silkfly Ambient (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_10",
+      "ID": "Silkfly Ambient",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_20",
+      "ID": "Nectar Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_20",
+      "ID": "Seth Stand NPC",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_14",
+      "ID": "Heart Piece",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_14",
+      "ID": "Shellwood Twig Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_14",
+      "ID": "Shellwood Twig Wall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Secret Mask New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Bell Wall Tall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Bell Wall Tall (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Bell Wall Tall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_13",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "grave_marker_break_grey",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shellwood Twig Wall (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shellwood Twig Wall top",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Shellwood Twig Wall start",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_11",
+      "ID": "Remasker New Twig Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_26",
+      "ID": "Shellwood Twig Wall (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_26",
+      "ID": "Nectar Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_26",
+      "ID": "Shellwood Hive (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_26",
+      "ID": "Shell Shard Fossil Shellwood (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Bell Wall Tall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Bell Wall Tall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Bell Wall Tall (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Bell Wall Tall (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Bell Wall Tall (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Remasker New (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_04",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_15",
+      "ID": "Shellwood Twig Wall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_15",
+      "ID": "Shellwood Twig Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_15",
+      "ID": "Nectar Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_Shrine",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Memory_Needolin",
+      "ID": "Reminder Needolin - Memory",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_04_left",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_04",
+      "ID": "Remasker New Sharp",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_02",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_02",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_02",
+      "ID": "crest_shrine_break_tube",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_12",
+      "ID": "weaver_lift_power_chamber",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_10",
+      "ID": "crest_shrine_break_tube (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_10",
+      "ID": "crest_shrine_break_tube (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_10",
+      "ID": "crest_shrine_break_tube",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_07",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_03",
+      "ID": "Boss Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_03",
+      "ID": "Moss Vine Cluster (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_03",
+      "ID": "Moss Vine Cluster (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_03",
+      "ID": "moss_berry_fruit",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_11",
+      "ID": "Silk Spool",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_11",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_08",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_08",
+      "ID": "Memory Orb Challenge (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_08",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Weave_05b",
+      "ID": "Heart Piece",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Crawl_04",
+      "ID": "Collectable Item Pickup Instant",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_15",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_15",
+      "ID": "Secret Mask New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_15",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_15",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_15",
+      "ID": "Collectable Item Pickup Instant",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "thread_memory",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "Silkfly Ambient Perched (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "Silkfly Ambient Perched",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_19",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Collectable Item Pickup (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_02",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_03",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_03",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_12",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_08",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_08",
+      "ID": "Sherma BellBench NPC",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_35",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_35b",
+      "ID": "Stalactite Group Bottom",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_42",
+      "ID": "Thief NPC Shop",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_32",
+      "ID": "Coral Crust Wall Tall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_32",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_32",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_32",
+      "ID": "Remasker New Sharp Ultra (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_32",
+      "ID": "Remasker New Sharp Ultra (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_32",
+      "ID": "tool_metal_deposit",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Secret Mask New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Silkfly Ambient Perched (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Silkfly Ambient Perched (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Silkfly Ambient Perched",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_01",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_12",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "Prince Cell Door",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "Dust_02Gate",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "greymoor_lever_simple_EDITED",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_03",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_03",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    }
+  ]
+}
