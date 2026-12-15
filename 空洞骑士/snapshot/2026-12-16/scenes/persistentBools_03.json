@@ -1,0 +1,844 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Greymoor_21",
+      "ID": "thread_memory",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Mapper Sit NPC",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Silk Spool",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Greymoor Stand Lever - Bridge",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Greymoor Stand Lever - Crane",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Craw_home_front",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Craw_home_front (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Craw_home_right",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_02",
+      "ID": "Flyaway Scene",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "greymoor_lever_simple",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "Craw_home_right",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "Surface Water Region",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Greymoor Stand Lever",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Greymoor Stand Lever (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Craw_home_right",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Craw_home_right (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15b",
+      "ID": "Remasker New Sharp Ultra (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Battle Scene",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_front (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_front (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_front",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_hang",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_hang (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_right",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "ID": "Craw_home_right (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Halfway_01",
+      "ID": "Hornet_pressure_plate_small_persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Halfway_01",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Halfway_01",
+      "ID": "Secret Mask New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_03",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_03",
+      "ID": "Hornet_cage_rect_lift_greymoor",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Silk Grub Small Cocoon 1 (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Small Persistent (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Small Persistent (5)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Silk Grub Large Cocoon",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Silk Grub Small Cocoon 2",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "propeller (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "propeller (4)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "propeller (3)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "propeller (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "Garmond Fighter",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "greymoor_breakable_plat (4)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "greymoor_breakable_plat (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "greymoor_breakable_plat (5)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "greymoor_breakable_plat (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "greymoor_breakable_plat (3)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "greymoor_breakable_plat",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_04",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_04",
+      "ID": "plank_wall_cluster",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_06",
+      "ID": "belltown_lever_drop_plat",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_06",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_07",
+      "ID": "One Way Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_07",
+      "ID": "greymoor_lever_simple",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_07",
+      "ID": "Garmond Aid NPC",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02",
+      "ID": "One Way Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02",
+      "ID": "Coal Bucket Plat (7)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02",
+      "ID": "Remasker New (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Song_lever_side",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "thread_memory",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Shell Shard 02 Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Shell Shard 03 Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Remasker New (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_02b",
+      "ID": "Remasker New Sharp Ultra (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "One Way Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Breakable Wall_Silhouette",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Song_Gate_small",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Secret Mask New Gate",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Harpoon Ring Pull Switch",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "City Shard Chest",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_10_Room",
+      "ID": "Toll Door Breakable Cog",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_20c",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_20c",
+      "ID": "Inverse Remasker (5)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_20c",
+      "ID": "Inverse Remasker (6)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_20c",
+      "ID": "greystore_floor_shortcut",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_20c",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_08",
+      "ID": "grey_wood_chain_plat_mid_breakable",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_08",
+      "ID": "greymoor_drop_propeller",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_08",
+      "ID": "Caravan Troup Member Short Greymoor",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Inverse Remasker (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Remasker New Sharp (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "greystore_floor_shortcut (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Med Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Med Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "plank_wall_cluster",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Small Persistent (5)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Small Persistent (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Small Persistent (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Small Persistent (6)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Geo Small Persistent (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_16",
+      "ID": "Surface Water Region",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_16",
+      "ID": "Collapser Small",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_06",
+      "ID": "Mines Lift",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_06",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown",
+      "ID": "craw_court_summons_pin",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown",
+      "ID": "Courier Short Bellhart",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown",
+      "ID": "Mapper Sit NPC",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_basement",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Belltown_07",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01",
+      "ID": "Nectar Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01",
+      "ID": "Shell Shard Fossil Shellwood (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01",
+      "ID": "Shell Shard Fossil Shellwood",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01",
+      "ID": "Shellwood Hive",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_02",
+      "ID": "Hornet_pressure_plate",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_02",
+      "ID": "Plank Solid 2",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_02",
+      "ID": "Nectar Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_02",
+      "ID": "Hornet_cage_rect_lift",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_02",
+      "ID": "Shellwood Hive (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    }
+  ]
+}
