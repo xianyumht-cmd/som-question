@@ -16,7 +16,7 @@ QuestCompletionData 21 条，17 条 IsCompleted=true，含前置/内部记录，
 | 项目 | 证据与状态 | 建议 |
 |---|---|---|
 | 针技 Needle Strike（蓄力斩） | hasChargeSlash=false | 蚀阶 Pinstress 处学习，优先 |
-| 灵丝风暴 Thread Storm | 快照工具清单无此技能 | 灰沼鸦虫湖上方遭遇战，优先 |
+| 灵丝风暴 Thread Storm | 玩家于2026-12-16确认已获取 | ✅ 不再重复推荐 |
 | 钟心镇修复 Restoration of Bellhart | 快照无独立完成记录；触发条件尚待核实 | 与 Pavo 对话、检查祈愿墙；升级一次针、出售遗物、镇外坐椅后返回 |
 | Roach Guts | 快照无完成记录，Tacks 未见 | 罪途 Crull 和 Benjin，10份虫内脏；第三幕前办完 |
 | Alchemist's Assistant | BlueScientistQuestOffered=false，快照无完成记录 | 虫道炼金术士，3株浆液植物 |
@@ -31,6 +31,6 @@ QuestCompletionData 21 条，17 条 IsCompleted=true，含前置/内部记录，
 | 皮尔比名字 | learnedPilbyName=false；已死亡 | 本周目对话分支已错过，无须重玩以追求成就 |
 | Garmond & Zaza | metGarmond=true，garmondPurposeConvo=true | 已有第一幕交谈证据；第二幕留意友好切磋，不要跳过 |
 
-第一幕并非必须清空所有支线才能进入第二幕，多数可回头补。当前推荐：鸦虫湖灵丝风暴（灰沼钟殿已完成）（如果打不过可后置）→蚀阶学习针技→末代裁决者。若希望先完整探索，可在灰沼之后去罪途接 Roach Guts 并处理绿色王子。进入第三幕前另行核对时限任务和结局。
+第一幕并非必须清空所有支线才能进入第二幕，多数可回头补。当前推荐：灵丝风暴已获取；下一步前往罪途接取并完成 Roach Guts（10份，第三幕前完成），再核对绿色王子，之后蚀阶学习针技并挑战末代裁决者。进入第三幕前另行核对时限任务和结局。
  
 资料（机制及位置，非玩家完成证据）：https://hollowknight.wiki/w/Wishes ; https://hollowknight.wiki/w/Garmond_and_Zaza ; https://hollowknight.wiki/w/Restoration_of_Bellhart ; https://hollowknight.wiki/w/Roach_Guts_(Wish) ; https://hollowknight.wiki/w/Alchemist%27s_Assistant ; https://hundopath.com/games/hollow-knight-silksong/guide/blasted-steps ; https://dimitris-klis.github.io/Silksong-Progress-Tracker/ 。外部站点可能包含新版本内容，以上只作现有主线相关核查。
