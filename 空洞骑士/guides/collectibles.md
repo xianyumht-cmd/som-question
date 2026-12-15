@@ -44,7 +44,7 @@
 仓库快照 Tool Metal=0。骸底镇商人购买标记=true；Bone_07 拾取=true；爆燃囊玩家确认已制作。完整来源需依据拾取标记、商店标记和公开位置表逐项校对。不能从库存倒推出所有消耗和来源。详见 snapshot 的 inventory、scenes。
  
 ## 跳蚤
-快照6只已救，ID：Bone_06、Dock_16、Bone_East_05、Bone_East_17b、Ant_03、Coral_35。所有已知 true/false 场景标记见 snapshot/player/fleas.json；西侧高塔玩家确认已救但具体场景 ID 暂不对应，先不计入额外数量。
+快照6只已救，ID：Bone_06、Dock_16、Bone_East_05、Bone_East_17b、Ant_03、Coral_35。所有已知 true/false 场景标记见 snapshot/player/fleas.json；西侧高塔玩家确认已救但具体场景 ID 暂不对应，先不计入额外数量。鸦虫湖跳蚤已由玩家明确确认救出，计入新增已确认项；精确总数待新存档核对。
  
 ## 工具和纹章
 快照19个已解锁工具，完整内部ID、余量、装备槽、物品和遗物见 snapshot/player/inventory.json。当前收割者纹章，已有2个回忆挂坠（快照值）；不要将持有量当实时值。爆燃囊已完成。
@@ -53,8 +53,8 @@
 ## 灰沼·鸦虫湖周边补充核查
 - 区域地图：存档 HasGreymoorMap=true，已购买；黑色区域表示尚未探索/绘入。到长椅使用羽毛笔更新地图。
 - 灵丝风暴：玩家已确认获取。
-- 三重镖 Threefold Pin：旧存档19个已解锁工具中没有此工具，标记为待收集。位置：从织者尖塔向右离开，沿念珠串上到最右平台，击败 Tallcraw 后打破其身后的隐藏墙。
-- 鸦虫湖跳蚤：旧存档 SavedFlea_Greymoor_15b=false，疑似未救；从三重镖平台向右下滑翔到第二个 Tallcraw 平台，再降到底层击败螨虫并打破笼子。玩家此前确认救出的中途酒馆东侧高塔跳蚤不重复计入此项。
+- 三重镖 Threefold Pin：玩家已确认获取（evt-20261216-009），不再重复推荐。
+- 鸦虫湖跳蚤：玩家已确认救出（evt-20261216-010）；Greymoor_15b 为此前推定对应 ID，待新存档核对。
 - 灰沼灵丝轴碎片：Greymoor_02/Silk Spool=true，已收集，不重复推荐。
 - 灰沼骨卷轴：旧存档 Relics 清单未见 Bone Scroll；位置在中途酒馆东侧秘密水道尽头尸体，属于灰沼其他区域，不在织者尖塔房间。
 - 灰沼记忆挂坠：位于 Bellway 西侧，旧存档状态需进一步核实。
