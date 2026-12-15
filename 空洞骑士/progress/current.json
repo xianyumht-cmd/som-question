@@ -21,7 +21,7 @@
     "snapshot_completion_pct": 31,
     "snapshot_playtime_seconds": 145490.484,
     "snapshot_respawn_scene": "Bonetown",
-    "current_location_last_reported": "灰沼钟殿附近（玩家刚敲钟）",
+    "current_location_last_reported": "灰沼鸦虫湖上层（灵丝风暴已获取；当前具体房间未知）",
     "max_health": 6,
     "mask_fragments_uncombined": 2,
     "mask_fragments_total_inferred": 6,
@@ -42,7 +42,8 @@
     "needolin": true,
     "clawline": false,
     "double_jump": false,
-    "silk_soar": false
+    "silk_soar": false,
+    "thread_storm": true
   },
   "collectibles": {
     "spool": {
@@ -181,13 +182,13 @@
       "Moorwing（defeatedVampireGnatBoss=false）",
       "Crow Court（defeatedCrowCourt=false）"
     ],
-    "notes": "深坞面甲遭遇战已完成；鸦虫湖遭遇战曾卡关，当前是否完成需确认。"
+    "notes": "深坞面甲遭遇战已完成；鸦虫湖遭遇战曾卡关，当前是否完成需确认。 灵丝风暴已由玩家确认获取；不据此自动更改 Crow Court 首领字段。"
   },
   "next_actions": [
     {
-      "id": "thread-storm",
+      "id": "roach-guts",
       "priority": 1,
-      "goal": "灰沼鸦虫湖上层获取灵丝风暴；若困难可后置",
+      "goal": "前往罪途找到 Crull 和 Benjin，接受 Roach Guts 祈愿；击败泥沼蟑螂收集10份内脏并交付，尽量在第三幕前完成。",
       "status": "open"
     },
     {
@@ -264,6 +265,13 @@
       "target": "greymoor-bellshrine",
       "status": "player_confirmed",
       "effect": "灰沼钟殿已敲响，五钟4/5→5/5；大门实际开启及长椅激活未确认"
+    },
+    {
+      "id": "evt-20261216-008",
+      "type": "ability",
+      "target": "thread-storm",
+      "status": "player_confirmed",
+      "effect": "玩家确认已获取灵丝风暴；不再推荐重复前往葬仪尖塔。关联鸦虫湖路线已走通，但不单独推断 Crow Court 首领标记。"
     }
   ],
   "uncertainty": [
