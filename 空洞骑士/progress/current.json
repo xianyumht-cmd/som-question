@@ -21,7 +21,7 @@
     "snapshot_completion_pct": 31,
     "snapshot_playtime_seconds": 145490.484,
     "snapshot_respawn_scene": "Bonetown",
-    "current_location_last_reported": "苔栖乡/骸底镇附近（最新精确房间未知）",
+    "current_location_last_reported": "骸底镇（长椅已修复，见过葬礼）",
     "max_health": 6,
     "mask_fragments_uncombined": 2,
     "mask_fragments_total_inferred": 6,
@@ -230,11 +230,42 @@
       "target": "rock-rollers-reward",
       "status": "player_confirmed",
       "effect": "讨伐及奖励均已完成；不推算额外灵丝轴"
+    },
+    {
+      "id": "evt-20261216-004",
+      "type": "town_story",
+      "target": "bonetown-bench-and-pilby-funeral",
+      "status": "player_confirmed",
+      "effect": "长椅已修复，见到无人报出姓名的葬礼，未见弗利克；不再要求等待修椅或找维修师。"
     }
   ],
   "uncertainty": [
     "快照之后未再次读取新存档；面甲和灵丝数基于已明确事件推算，不把快照金额当实时余额。",
     "高塔跳蚤对应的 SavedFlea 场景 ID 尚未对齐。",
     "旧聊天附件165594字节早于仓库165830字节存档；已选择后者。"
-  ]
+  ],
+  "town_events": {
+    "bonetown": {
+      "bench_repaired": {
+        "status": "player_confirmed",
+        "value": true
+      },
+      "pilby_funeral": {
+        "status": "player_confirmed",
+        "seen": true,
+        "dialogue": "询问逝者姓名，无人回答",
+        "deceased": "皮尔比（由葬礼剧情核对）",
+        "name_known_before_death": "inferred_false"
+      },
+      "flick": {
+        "status": "player_confirmed",
+        "observation": "未见维修师；不是尚未修复的证据",
+        "next_action": "不必反复刷新寻找，继续主线；如有新的祈愿再处理"
+      },
+      "reference_urls": [
+        "https://hollowknight.wiki/w/Solemn_Pilgrim",
+        "https://hollowknight.wiki/w/Flick_the_Fixer"
+      ]
+    }
+  }
 }
