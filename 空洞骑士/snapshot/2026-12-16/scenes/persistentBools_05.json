@@ -1,0 +1,46 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Wisp_03",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Wisp_03",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Wisp_03",
+      "ID": "plank_wall_cluster",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09b",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09b",
+      "ID": "Remasker New Sharp (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09b",
+      "ID": "Wind Rock (6)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09b",
+      "ID": "Wind Rock (4)",
+      "Value": true,
+      "Mutator": 0
+    }
+  ]
+}
