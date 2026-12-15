@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "updated_local_date": "2026-12-16",
+  "snapshot": "snapshot/2026-12-16/manifest.json",
+  "source_git_blob": "0f4744a91727bf398d43bf7c5589df8f991e54c2",
+  "source_priority": [
+    "newer verified save",
+    "explicit player report after snapshot",
+    "verified external guide for mechanics only",
+    "inference (label, never overwrite confirmation)"
+  ],
+  "status_values": [
+    "save_confirmed",
+    "player_confirmed",
+    "inferred",
+    "unknown",
+    "not_yet_accessible"
+  ],
+  "character": {
+    "game_version": "1.1.33404",
+    "snapshot_completion_pct": 31,
+    "snapshot_playtime_seconds": 145490.484,
+    "snapshot_respawn_scene": "Bonetown",
+    "current_location_last_reported": "苔栖乡/骸底镇附近（最新精确房间未知）",
+    "max_health": 6,
+    "mask_fragments_uncombined": 2,
+    "mask_fragments_total_inferred": 6,
+    "silk_capacity": 11,
+    "silk_fragments_uncombined": 1,
+    "silk_fragments_total_inferred": 5,
+    "needle_upgrades": 1,
+    "crest": "Reaper",
+    "memory_lockets_snapshot": 2,
+    "tool_metal_snapshot": 0,
+    "shell_shards_snapshot": 94,
+    "loose_rosaries_snapshot": 0
+  },
+  "abilities": {
+    "dash": true,
+    "drifters_cloak": true,
+    "cling_grip": true,
+    "needolin": true,
+    "clawline": false,
+    "double_jump": false,
+    "silk_soar": false
+  },
+  "collectibles": {
+    "spool": {
+      "base_game_total": 18,
+      "confirmed": [
+        {
+          "id": "spool-mossgrotto",
+          "location": "骸底镇上方/苔栖乡隐藏墙",
+          "status": "player_confirmed"
+        },
+        {
+          "id": "spool-deep-docks-central",
+          "location": "深坞中央岩浆机关",
+          "status": "save_confirmed",
+          "evidence": "Bone_East_13/Silk Spool=true；玩家也确认"
+        },
+        {
+          "id": "spool-greymoor",
+          "location": "灰沼气球跑酷",
+          "status": "save_confirmed",
+          "evidence": "Greymoor_02/Silk Spool=true"
+        },
+        {
+          "id": "spool-bellhart",
+          "location": "钟心镇商人",
+          "status": "save_confirmed",
+          "evidence": "PurchasedBelltownSpoolSegment=true"
+        },
+        {
+          "id": "spool-atla",
+          "location": "阿特拉织巢",
+          "status": "save_confirmed",
+          "evidence": "Weave_11/Silk Spool=true"
+        }
+      ],
+      "remaining_act1": [
+        {
+          "id": "spool-slab",
+          "location": "罪石牢狱 The Slab",
+          "status": "unknown",
+          "requirement": "蛛攀术以及进入牢狱的途径；先核对安全路线"
+        }
+      ]
+    },
+    "mask": {
+      "base_game_total": 20,
+      "confirmed": [
+        {
+          "id": "mask-pebb",
+          "evidence": "PurchasedBonebottomHeartPiece=true"
+        },
+        {
+          "id": "mask-docks",
+          "evidence": "Dock_08/Heart Piece=true"
+        },
+        {
+          "id": "mask-far-fields",
+          "evidence": "Bone_East_20/Heart Piece=true"
+        },
+        {
+          "id": "mask-wormways",
+          "evidence": "Crawl_02/Heart Piece=true"
+        },
+        {
+          "id": "mask-shellwood",
+          "evidence": "Shellwood_14/Heart Piece=true"
+        },
+        {
+          "id": "mask-atla",
+          "evidence": "Weave_05b/Heart Piece=true"
+        }
+      ],
+      "all_six_normal_act1_sources_collected": true
+    },
+    "fleas": {
+      "save_confirmed_count": 6,
+      "save_confirmed_flags": [
+        "Bone_06",
+        "Dock_16",
+        "Bone_East_05",
+        "Bone_East_17b",
+        "Ant_03",
+        "Coral_35"
+      ],
+      "unresolved_player_report": "中途酒馆西侧高塔跳蚤已救；两个 Greymoor 的 SavedFlea 标记在快照仍为 false，未确定对应 ID 或发生时序，不叠加数量。"
+    },
+    "craftmetal": {
+      "snapshot_amount": 0,
+      "confirmed_source_flags": [
+        "PurchasedBonebottomToolMetal=true",
+        "Bone_07/Collectable Item Pickup - Tool Metal=true"
+      ],
+      "confirmed_crafted": "爆燃囊（玩家确认）",
+      "other_pickup_mapping": "待逐项核验，不凭库存倒推出来源"
+    }
+  },
+  "quests": {
+    "completed_confirmed": [
+      "失踪送货员",
+      "爆燃燧甲虫讨伐及领取奖励",
+      "颅骨暴君首次讨伐",
+      "紫花收集（Shell Flowers）",
+      "Save the Fleas",
+      "Mossberry Collection 1",
+      "Building Materials",
+      "Pilgrim Rags",
+      "Brolly Get",
+      "Building Materials (Bridge)",
+      "The Threadspun Town",
+      "Shiny Bell Goomba",
+      "Crow Feathers",
+      "Belltown House Start"
+    ],
+    "open_snapshot": [
+      "Citadel Seeker",
+      "Journal",
+      "A Pinsmiths Tools",
+      "Grand Gate Bellshrines"
+    ]
+  },
+  "bosses": {
+    "confirmed": [
+      "苔藓之母",
+      "钟道兽",
+      "蕾丝第一次",
+      "第四合唱者",
+      "颅骨暴君第一次",
+      "黑寡妇",
+      "甲木林 Splinter Queen"
+    ],
+    "post_snapshot_player_confirmed": [
+      "骸底镇颅骨暴君突袭（第二次）"
+    ],
+    "not_defeated_snapshot": [
+      "末代裁决者",
+      "Moorwing（defeatedVampireGnatBoss=false）",
+      "Crow Court（defeatedCrowCourt=false）"
+    ],
+    "notes": "深坞面甲遭遇战已完成；鸦虫湖遭遇战曾卡关，当前是否完成需确认。"
+  },
+  "next_actions": [
+    {
+      "id": "act1-main",
+      "priority": 1,
+      "goal": "考虑推进蚀阶末代裁决者，进入第二幕；先核对当前主线入口、椅子和所需钟。",
+      "status": "open"
+    },
+    {
+      "id": "locket-review",
+      "priority": 2,
+      "goal": "检查并按需要使用快照中的2个回忆挂坠；不要假设现仍持有。",
+      "status": "unknown"
+    },
+    {
+      "id": "pinsmith",
+      "priority": 3,
+      "goal": "针匠工具任务仍未完成（快照）；核验路线及前置。",
+      "status": "open"
+    },
+    {
+      "id": "spool-slab",
+      "priority": 4,
+      "goal": "若想先补第6块灵丝轴碎片，核实罪石牢狱入场条件；不强行进入。",
+      "status": "unknown"
+    }
+  ],
+  "post_snapshot_events": [
+    {
+      "id": "evt-20261216-001",
+      "type": "boss",
+      "target": "bonetown-tyrant-rematch",
+      "status": "player_confirmed",
+      "effect": "第二次颅骨暴君已击败；不重复推荐"
+    },
+    {
+      "id": "evt-20261216-002",
+      "type": "collectible",
+      "target": "spool-mossgrotto",
+      "status": "player_confirmed",
+      "effect": "碎片余数0→1，累计4→5（推算）"
+    },
+    {
+      "id": "evt-20261216-003",
+      "type": "quest",
+      "target": "rock-rollers-reward",
+      "status": "player_confirmed",
+      "effect": "讨伐及奖励均已完成；不推算额外灵丝轴"
+    }
+  ],
+  "uncertainty": [
+    "快照之后未再次读取新存档；面甲和灵丝数基于已明确事件推算，不把快照金额当实时余额。",
+    "高塔跳蚤对应的 SavedFlea 场景 ID 尚未对齐。",
+    "旧聊天附件165594字节早于仓库165830字节存档；已选择后者。"
+  ]
+}
