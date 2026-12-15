@@ -187,7 +187,7 @@
     {
       "id": "act1-main",
       "priority": 1,
-      "goal": "考虑推进蚀阶末代裁决者，进入第二幕；先核对当前主线入口、椅子和所需钟。",
+      "goal": "敲响灰沼最后一座钟殿（已确认4/5），然后前往蚀阶末代裁决者，进入第二幕。",
       "status": "open"
     },
     {
@@ -199,7 +199,7 @@
     {
       "id": "pinsmith",
       "priority": 3,
-      "goal": "针匠工具任务仍未完成（快照）；核验路线及前置。",
+      "goal": "第二次织针强化需第二幕圣堡苍白油，优先低语书库通往圣咏殿的隐藏拾取点；返回钟心镇普林尼。不是敲钟直接升级。",
       "status": "open"
     },
     {
@@ -244,6 +244,13 @@
       "target": "pilby-dialogue",
       "status": "save_confirmed",
       "effect": "旧快照已记录皮尔比死亡和未获知姓名；友谊4，缺 pilbyFirstRepeatConvo。玩家确认曾多次交谈；不再归因于交谈次数少。"
+    },
+    {
+      "id": "evt-20261216-006",
+      "type": "main_story_status",
+      "target": "grand-gate-bells",
+      "status": "save_confirmed",
+      "effect": "存档五钟已敲四座，灰沼未敲；玩家报告一致。纠正第二次武器强化前置为第二幕苍白油。"
     }
   ],
   "uncertainty": [
@@ -294,5 +301,18 @@
         "https://hollowknight.wiki/w/Flick_the_Fixer"
       ]
     }
+  },
+  "main_gate": {
+    "status": "save_confirmed",
+    "bellshrines": {
+      "marrow": true,
+      "deep_docks": true,
+      "greymoor": false,
+      "bellhart": true,
+      "shellwood": true
+    },
+    "source": "snapshot/2026-12-16/player/exploration.json",
+    "player_report": "朝圣大门还差灰沼的钟声，与存档一致",
+    "next": "敲响灰沼钟殿，再前往蚀阶挑战末代裁决者"
   }
 }
