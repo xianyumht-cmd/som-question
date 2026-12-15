@@ -1,0 +1,844 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Ant_02",
+      "ID": "Bone Hunter Throw",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_02",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_09",
+      "ID": "grave_marker_break_grey",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_09",
+      "ID": "sack_breakable_single",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_09",
+      "ID": "Pilgrim 01",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_09",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_08",
+      "ID": "Heart Piece",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_08",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_08",
+      "ID": "Song_Gate_small",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_08",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_08",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_05",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_05",
+      "ID": "Song_Gate_small",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_05",
+      "ID": "Song_lever_side (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_05",
+      "ID": "Barrel Plat Lift (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_01",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_01",
+      "ID": "Geo Med Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_01",
+      "ID": "Geo Small Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_01",
+      "ID": "Geo Small Persistent (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_01",
+      "ID": "Song_lever_side (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_01",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_01",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_01",
+      "ID": "Barrel Plat Lift",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_01",
+      "ID": "Barrel Plat Lift (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_02",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_02",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_12",
+      "ID": "Song_Gate_small",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_12",
+      "ID": "Song_Gate_small_demo",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_12",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_12",
+      "ID": "Dock Key Receptacle",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Shell Shard 02 Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Shell Shard 01 Persistent",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Song_Gate_small",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Collectable Item Pickup (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "dock_sealed_gate",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Room_Forge",
+      "ID": "Lava Box",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_10",
+      "ID": "dock_pressure_plate_lock",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_12",
+      "ID": "Thief Dummy",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_12",
+      "ID": "jail_door (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_12",
+      "ID": "jail_door (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_12",
+      "ID": "Pilgrim StaffWielder",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_12",
+      "ID": "Thief NPC Save",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Coal Bucket Plat",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Coal Bucket Plat (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Coal Bucket Plat (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Coal Bucket Plat (6)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Coal Bucket Plat (3)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Coal Bucket Plat (4)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_13",
+      "ID": "Silk Spool",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_06_Church",
+      "ID": "Song_lever_side",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_06_Church",
+      "ID": "Remasker New Sharp Ultra",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_06_Church",
+      "ID": "City Shard Chest",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_03",
+      "ID": "grave_marker_break_grey",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_03",
+      "ID": "DockDashExplodeRock",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_03",
+      "ID": "Bone Hunter Child Alerter",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_04",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_04",
+      "ID": "explode_wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "Song_Gate_small (3)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "Song_lever_side",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_05b",
+      "ID": "ant_lever_persistent",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Ant_05b",
+      "ID": "Battle Scene",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_04b",
+      "ID": "Reminder Look Down",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_04b",
+      "ID": "Collectable Item Pickup",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_04b",
+      "ID": "Remasker New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_04b",
+      "ID": "Breakable Wall (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellshrine_05",
+      "ID": "Song_lever_side old",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "Secret Mask New (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "Remasker_Left",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "Secret Mask New (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "explode_wall (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "explode_wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "explode_wall (5)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "explode_wall (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_07",
+      "ID": "explode_wall (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_21",
+      "ID": "Mapper Sit NPC",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03b",
+      "ID": "Breakable Wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03b",
+      "ID": "Remasker New (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03b",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dock_03b",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_08",
+      "ID": "Remasker New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09",
+      "ID": "Secret Mask New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09",
+      "ID": "Wind Rock (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09",
+      "ID": "Wind Rock (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_09",
+      "ID": "Wind Rock (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "Inverse Remasker",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "Collectable Item Pickup",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "DropBomb Rock (2)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "Secret Mask New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "explode_wall (4)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "explode_wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "explode_wall (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14",
+      "ID": "explode_wall (3)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14b",
+      "ID": "DropBomb Rock",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14b",
+      "ID": "DropBomb Rock (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14b",
+      "ID": "Spine Floater Spine P (2)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_14b",
+      "ID": "Spine Floater Spine P (4)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_16",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_03",
+      "ID": "bell_toll_machine",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_03",
+      "ID": "Secret Mask New",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_03",
+      "ID": "Secret Mask New (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_03",
+      "ID": "Wind Rock (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_03",
+      "ID": "Wind Rock",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bellway_03",
+      "ID": "craw_court_summons_pin",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "DontDestroyOnLoad",
+      "ID": "Collectable Item Pickup Instant(Clone)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "Heart Piece",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "DropBomb Rock",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "Remasker New Sharp",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "explode_wall_norck",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "Wind Rock (9)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "Wind Rock (10)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_20",
+      "ID": "Wind Rock (8)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_10",
+      "ID": "Remasker New (1)",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_10",
+      "ID": "Chain Drop Platform (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_10",
+      "ID": "Pilgrim 02 (Unique female)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Song_lever_side",
+      "ID": "Bone_East_10_Church",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Pilgrims Rest",
+      "ID": "Toll Door",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "Song_lever_side (1)",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "DropBomb Rock",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "Wind Rock",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "explode_wall",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "Bone East 11 Cross Over Group",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_11",
+      "ID": "Remasker New Sharp",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_17",
+      "ID": "Secret Mask New",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_17",
+      "ID": "Ant Chest",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_17",
+      "ID": "ant_lever_persistent",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_17b",
+      "ID": "Breakable Wall",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_01",
+      "ID": "Song_lever_side",
+      "Value": true,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_01",
+      "ID": "Bell Chain Plat",
+      "Value": false,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_13",
+      "ID": "Remasker New (1)",
+      "Value": true,
+      "Mutator": 0
+    }
+  ]
+}
