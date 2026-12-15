@@ -186,32 +186,44 @@
   },
   "next_actions": [
     {
-      "id": "roach-guts",
+      "id": "threefold-pin",
       "priority": 1,
+      "goal": "在鸦虫湖上方灵丝风暴尖塔离开后向右，沿念珠串到最右上平台，击败 Tallcraw 并打破其身后的隐藏墙，取得 Threefold Pin。",
+      "status": "open"
+    },
+    {
+      "id": "craw-lake-flea",
+      "priority": 2,
+      "goal": "从 Threefold Pin 平台向右下滑翔到第二只 Tallcraw 所在平台，再下降到底层，击败螨虫并打破跳蚤笼；旧存档 SavedFlea_Greymoor_15b=false，需玩家确认。",
+      "status": "open"
+    },
+    {
+      "id": "roach-guts",
+      "priority": 3,
       "goal": "前往罪途找到 Crull 和 Benjin，接受 Roach Guts 祈愿；击败泥沼蟑螂收集10份内脏并交付，尽量在第三幕前完成。",
       "status": "open"
     },
     {
       "id": "act1-main",
-      "priority": 2,
+      "priority": 4,
       "goal": "五座钟殿均已敲响；前往蚀阶开启大门并挑战末代裁决者，先按既定路线补支线",
       "status": "open"
     },
     {
       "id": "locket-review",
-      "priority": 3,
+      "priority": 5,
       "goal": "检查并按需要使用快照中的2个回忆挂坠；不要假设现仍持有。",
       "status": "unknown"
     },
     {
       "id": "pinsmith",
-      "priority": 4,
+      "priority": 6,
       "goal": "第二次织针强化需第二幕圣堡苍白油，优先低语书库通往圣咏殿的隐藏拾取点；返回钟心镇普林尼。不是敲钟直接升级。",
       "status": "open"
     },
     {
       "id": "spool-slab",
-      "priority": 5,
+      "priority": 7,
       "goal": "若想先补第6块灵丝轴碎片，核实罪石牢狱入场条件；不强行进入。",
       "status": "unknown"
     }
@@ -338,6 +350,42 @@
     "bellshrines_evidence": {
       "greymoor": "player_confirmed: evt-20261216-007",
       "others": "save_confirmed: snapshot/2026-12-16/player/exploration.json"
+    }
+  },
+  "regional_audit": {
+    "greymoor": {
+      "map": {
+        "status": "save_confirmed_owned",
+        "flag": "HasGreymoorMap=true",
+        "mapAllRooms": false,
+        "explanation": "地图已购；黑色房间表示尚未探索/尚未绘入，不是缺少区域地图。坐长椅使用羽毛笔更新已探索部分。"
+      },
+      "thread_storm": {
+        "status": "player_confirmed",
+        "obtained": true
+      },
+      "threefold_pin": {
+        "status": "not_in_snapshot",
+        "evidence": "snapshot/player/inventory.json 的19个已解锁工具中没有 Threefold Pin",
+        "location": "鸦虫湖上方路线最右侧，高处 Tallcraw 守卫的隐藏墙后"
+      },
+      "craw_lake_flea": {
+        "status": "likely_unrescued_pending_confirmation",
+        "evidence": "SavedFlea_Greymoor_15b=false；旧存档另有 Greymoor_06=false，但玩家已确认中途酒馆东侧高塔跳蚤获救，故此处不将两者都视为未救",
+        "location": "鸦虫湖右侧，从 Threefold Pin 平台向右下滑翔，下降到下层笼子"
+      },
+      "greymoor_spool_fragment": {
+        "status": "save_confirmed_collected",
+        "evidence": "Greymoor_02/Silk Spool=true"
+      },
+      "bone_scroll": {
+        "status": "not_in_snapshot_relic_inventory",
+        "location": "中途酒馆东侧秘密水道尽头尸体；与鸦虫湖尖塔不是同一房间"
+      },
+      "memory_locket": {
+        "status": "needs_verification",
+        "location": "灰沼 Bellway 西侧"
+      }
     }
   }
 }
