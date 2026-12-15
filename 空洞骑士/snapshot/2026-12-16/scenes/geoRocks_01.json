@@ -1,0 +1,136 @@
+{
+  "serializedList": [
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Geo Rock 3",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_01c",
+      "ID": "Geo Rock 1 (1)",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_04",
+      "ID": "Geo Rock 3",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Geo Rock 1",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Geo Rock 2 (1)",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_16",
+      "ID": "Geo Rock 2",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Aspid_01",
+      "ID": "Geo Rock 2",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_14",
+      "ID": "Geo Rock 1",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_08",
+      "ID": "Geo Rock 1",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_08",
+      "ID": "Geo Rock 2",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "Geo Rock 2",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_15",
+      "ID": "Geo Rock 1",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Bone_East_08",
+      "ID": "Geo Rock 2",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_01",
+      "ID": "Geo Rock Deepnest",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_15",
+      "ID": "Geo Rock 1",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "ID": "Geo Rock Deepnest",
+      "Value": 3,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_05",
+      "ID": "Geo Rock Deepnest",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_06",
+      "ID": "Geo Rock Deepnest",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Greymoor_07",
+      "ID": "Geo Rock Deepnest",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Shellwood_26",
+      "ID": "Geo Rock 3",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Coral_12",
+      "ID": "Geo Rock Deepnest",
+      "Value": 0,
+      "Mutator": 0
+    },
+    {
+      "SceneName": "Dust_02",
+      "ID": "Geo Rock Deepnest",
+      "Value": 3,
+      "Mutator": 0
+    }
+  ]
+}
