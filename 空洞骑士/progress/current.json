@@ -21,7 +21,7 @@
     "snapshot_completion_pct": 31,
     "snapshot_playtime_seconds": 145490.484,
     "snapshot_respawn_scene": "Bonetown",
-    "current_location_last_reported": "灰沼鸦虫湖上层（灵丝风暴已获取；当前具体房间未知）",
+    "current_location_last_reported": "灰沼钟殿长椅附近（最新地图截图白色人物标记）",
     "max_health": 6,
     "mask_fragments_uncombined": 2,
     "mask_fragments_total_inferred": 6,
@@ -128,7 +128,17 @@
         "Ant_03",
         "Coral_35"
       ],
-      "unresolved_player_report": "中途酒馆西侧高塔跳蚤已救；两个 Greymoor 的 SavedFlea 标记在快照仍为 false，未确定对应 ID 或发生时序，不叠加数量。"
+      "unresolved_player_report": "中途酒馆西侧高塔跳蚤已救，场景 ID 尚未确定；鸦虫湖跳蚤本次明确确认已救，暂不将其与高塔跳蚤重复累计。",
+      "post_snapshot_confirmed": [
+        {
+          "id": "craw-lake-flea",
+          "status": "player_confirmed",
+          "candidate_scene": "Greymoor_15b",
+          "scene_mapping": "inferred"
+        }
+      ],
+      "minimum_known_rescued": 7,
+      "count_note": "快照6只，加本次明确确认的鸦虫湖跳蚤（此前未记入）；西侧高塔跳蚤的身份仍待核对，不重复计数，精确总数待新存档。"
     },
     "craftmetal": {
       "snapshot_amount": 0,
@@ -186,44 +196,32 @@
   },
   "next_actions": [
     {
-      "id": "threefold-pin",
-      "priority": 1,
-      "goal": "在鸦虫湖上方灵丝风暴尖塔离开后向右，沿念珠串到最右上平台，击败 Tallcraw 并打破其身后的隐藏墙，取得 Threefold Pin。",
-      "status": "open"
-    },
-    {
-      "id": "craw-lake-flea",
-      "priority": 2,
-      "goal": "从 Threefold Pin 平台向右下滑翔到第二只 Tallcraw 所在平台，再下降到底层，击败螨虫并打破跳蚤笼；旧存档 SavedFlea_Greymoor_15b=false，需玩家确认。",
-      "status": "open"
-    },
-    {
       "id": "roach-guts",
-      "priority": 3,
+      "priority": 1,
       "goal": "前往罪途找到 Crull 和 Benjin，接受 Roach Guts 祈愿；击败泥沼蟑螂收集10份内脏并交付，尽量在第三幕前完成。",
       "status": "open"
     },
     {
       "id": "act1-main",
-      "priority": 4,
+      "priority": 2,
       "goal": "五座钟殿均已敲响；前往蚀阶开启大门并挑战末代裁决者，先按既定路线补支线",
       "status": "open"
     },
     {
       "id": "locket-review",
-      "priority": 5,
+      "priority": 3,
       "goal": "检查并按需要使用快照中的2个回忆挂坠；不要假设现仍持有。",
       "status": "unknown"
     },
     {
       "id": "pinsmith",
-      "priority": 6,
+      "priority": 4,
       "goal": "第二次织针强化需第二幕圣堡苍白油，优先低语书库通往圣咏殿的隐藏拾取点；返回钟心镇普林尼。不是敲钟直接升级。",
       "status": "open"
     },
     {
       "id": "spool-slab",
-      "priority": 7,
+      "priority": 5,
       "goal": "若想先补第6块灵丝轴碎片，核实罪石牢狱入场条件；不强行进入。",
       "status": "unknown"
     }
@@ -284,6 +282,20 @@
       "target": "thread-storm",
       "status": "player_confirmed",
       "effect": "玩家确认已获取灵丝风暴；不再推荐重复前往葬仪尖塔。关联鸦虫湖路线已走通，但不单独推断 Crow Court 首领标记。"
+    },
+    {
+      "id": "evt-20261216-009",
+      "type": "tool",
+      "target": "threefold-pin",
+      "status": "player_confirmed",
+      "effect": "三重镖已获得，移除待收集路线。"
+    },
+    {
+      "id": "evt-20261216-010",
+      "type": "flea_rescue",
+      "target": "craw-lake-flea",
+      "status": "player_confirmed",
+      "effect": "鸦虫湖跳蚤已救，移除待收集路线；场景对应 Greymoor_15b 待新存档验证，不与高塔跳蚤重复计数。"
     }
   ],
   "uncertainty": [
@@ -346,7 +358,7 @@
     },
     "source": "snapshot/2026-12-16/player/exploration.json",
     "player_report": "灰沼钟殿已敲响；其余四座由快照确认",
-    "next": "五钟齐全；朝圣大门可前往开启，实际开门尚未确认；按玩家选定路线先取灵丝风暴",
+    "next": "五钟齐全；朝圣大门实际开门尚未确认。灵丝风暴、三重镖、鸦虫湖跳蚤已完成；准备进入罪途。",
     "bellshrines_evidence": {
       "greymoor": "player_confirmed: evt-20261216-007",
       "others": "save_confirmed: snapshot/2026-12-16/player/exploration.json"
@@ -365,14 +377,16 @@
         "obtained": true
       },
       "threefold_pin": {
-        "status": "not_in_snapshot",
-        "evidence": "snapshot/player/inventory.json 的19个已解锁工具中没有 Threefold Pin",
-        "location": "鸦虫湖上方路线最右侧，高处 Tallcraw 守卫的隐藏墙后"
+        "status": "player_confirmed",
+        "evidence": "玩家明确确认已拿到三重镖；旧快照无该工具。",
+        "location": "鸦虫湖上方路线最右侧，高处 Tallcraw 守卫的隐藏墙后",
+        "obtained": true
       },
       "craw_lake_flea": {
-        "status": "likely_unrescued_pending_confirmation",
-        "evidence": "SavedFlea_Greymoor_15b=false；旧存档另有 Greymoor_06=false，但玩家已确认中途酒馆东侧高塔跳蚤获救，故此处不将两者都视为未救",
-        "location": "鸦虫湖右侧，从 Threefold Pin 平台向右下滑翔，下降到下层笼子"
+        "status": "player_confirmed",
+        "evidence": "玩家明确确认鸦虫湖跳蚤已救；Greymoor_15b 为此前推定的对应 ID，尚待新存档确认。",
+        "location": "鸦虫湖右侧，从 Threefold Pin 平台向右下滑翔，下降到下层笼子",
+        "rescued": true
       },
       "greymoor_spool_fragment": {
         "status": "save_confirmed_collected",
