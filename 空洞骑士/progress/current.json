@@ -237,6 +237,13 @@
       "target": "bonetown-bench-and-pilby-funeral",
       "status": "player_confirmed",
       "effect": "长椅已修复，见到无人报出姓名的葬礼，未见弗利克；不再要求等待修椅或找维修师。"
+    },
+    {
+      "id": "evt-20261216-005",
+      "type": "story_evidence",
+      "target": "pilby-dialogue",
+      "status": "save_confirmed",
+      "effect": "旧快照已记录皮尔比死亡和未获知姓名；友谊4，缺 pilbyFirstRepeatConvo。玩家确认曾多次交谈；不再归因于交谈次数少。"
     }
   ],
   "uncertainty": [
@@ -255,7 +262,27 @@
         "seen": true,
         "dialogue": "询问逝者姓名，无人回答",
         "deceased": "皮尔比（由葬礼剧情核对）",
-        "name_known_before_death": "inferred_false"
+        "name_known_before_death": "save_confirmed_false",
+        "player_dialogue_report": "多次与皮尔比交谈，反复听到陪他坐多久都行的重复台词。",
+        "snapshot_evidence": {
+          "source": "snapshot/2026-12-16/player/other_flags_02.json",
+          "learnedPilbyName": false,
+          "pilbyFriendship": 4,
+          "pilbyMeetConvo": true,
+          "pilbyCampConvo": true,
+          "pilbyFirstRepeatConvo": false,
+          "pilbyMosstownConvo": true,
+          "pilbyGotSprintConvo": true,
+          "pilbyBellhartConvo": true,
+          "pilbyKilled": true,
+          "boneBottomFuneral": false,
+          "boneBottomFuneralComplete": false
+        },
+        "missed_conversation": {
+          "status": "inferred",
+          "detail": "五段阶段对话中缺 pilbyFirstRepeatConvo；维基对应取得灵丝矛前的朝圣原因对话。重复交谈不补足已错过的阶段。"
+        },
+        "reference_url": "https://hollowknight.wiki/w/Pilby"
       },
       "flick": {
         "status": "player_confirmed",
