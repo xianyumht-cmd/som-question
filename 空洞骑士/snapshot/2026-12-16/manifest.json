@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "source": "空洞骑士/user1.dat",
+  "source_ref": "main",
+  "source_commit": "3e86c80131895b95263745135ed64fd3433ffd33",
+  "source_git_blob": "0f4744a91727bf398d43bf7c5589df8f991e54c2",
+  "source_bytes": 165830,
+  "game_version": "1.1.33404",
+  "player_fields_total": 1484,
+  "player_fields_exported": 1483,
+  "omitted_fields": [
+    "profileID"
+  ],
+  "scene_record_counts": {
+    "persistentBools": 567,
+    "persistentInts": 178,
+    "geoRocks": 22
+  },
+  "files": [
+    "player/character.json",
+    "player/inventory.json",
+    "player/quests.json",
+    "player/exploration.json",
+    "player/combat.json",
+    "player/fleas.json",
+    "player/other_flags_01.json",
+    "player/other_flags_02.json",
+    "player/other_flags_03.json",
+    "player/other_flags_04.json",
+    "player/other_flags_05.json",
+    "scenes/persistentBools_01.json",
+    "scenes/persistentBools_02.json",
+    "scenes/persistentBools_03.json",
+    "scenes/persistentBools_04.json",
+    "scenes/persistentBools_05.json",
+    "scenes/persistentInts_01.json",
+    "scenes/persistentInts_02.json",
+    "scenes/geoRocks_01.json"
+  ],
+  "verified_readback": true,
+  "note": "只读历史快照；player/ 分组并集重建 playerData（不含 profileID）；scenes/ 同类文件按数字顺序拼接 serializedList。最新进度叠加 progress/current.json 与事件日志。"
+}
